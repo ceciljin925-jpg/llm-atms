@@ -1,0 +1,179 @@
+{
+  "meta": {
+    "plan": "Step5_Plan_S1_LongMemEval_Holdout_N140",
+    "freeze_version": "v4.1-clean-adaptive-ev",
+    "s1_manifest_sha256": "227ce146cb102d86cb7427a106d7bda14a6cf713eae02d018c31084e12a7da22",
+    "base_model": "qwen/qwen3-235b-a22b-2507",
+    "base_url": "https://openrouter.ai/api/v1",
+    "judge_model": "google/gemini-3.1-flash-lite",
+    "embedding_model": "sentence-transformers/all-minilm-l6-v2",
+    "aux_base_url": "https://openrouter.ai/api/v1",
+    "n_questions_target": 140,
+    "n_source_clusters": 137,
+    "arms": [
+      "flat_hybrid_rag",
+      "llmatms_full",
+      "llmatms_no_ledger"
+    ],
+    "updated_utc": "2026-12-01T14:02:57.938896+00:00"
+  },
+  "status": "COMPLETE",
+  "arms": {
+    "flat_hybrid_rag": {
+      "n_total": 140,
+      "correct_total": 96,
+      "Overall": 68.6,
+      "by_stratum": {
+        "abstention": {
+          "correct": 18,
+          "total": 20,
+          "acc": 90.0
+        },
+        "knowledge-update": {
+          "correct": 17,
+          "total": 20,
+          "acc": 85.0
+        },
+        "multi-session": {
+          "correct": 7,
+          "total": 20,
+          "acc": 35.0
+        },
+        "single-session-assistant": {
+          "correct": 15,
+          "total": 20,
+          "acc": 75.0
+        },
+        "single-session-preference": {
+          "correct": 12,
+          "total": 20,
+          "acc": 60.0
+        },
+        "single-session-user": {
+          "correct": 18,
+          "total": 20,
+          "acc": 90.0
+        },
+        "temporal-reasoning": {
+          "correct": 9,
+          "total": 20,
+          "acc": 45.0
+        }
+      },
+      "total_calls": 140,
+      "prompt_tokens": 258373,
+      "completion_tokens": 12716,
+      "n_target": 140,
+      "complete": true,
+      "est_base_usd": 0.0463,
+      "judge_prompt_tokens": 35593,
+      "judge_completion_tokens": 141,
+      "est_judge_usd": 0.0091,
+      "errors_count": 0
+    },
+    "llmatms_full": {
+      "n_total": 140,
+      "correct_total": 98,
+      "Overall": 70.0,
+      "by_stratum": {
+        "abstention": {
+          "correct": 15,
+          "total": 20,
+          "acc": 75.0
+        },
+        "knowledge-update": {
+          "correct": 19,
+          "total": 20,
+          "acc": 95.0
+        },
+        "multi-session": {
+          "correct": 8,
+          "total": 20,
+          "acc": 40.0
+        },
+        "single-session-assistant": {
+          "correct": 17,
+          "total": 20,
+          "acc": 85.0
+        },
+        "single-session-preference": {
+          "correct": 14,
+          "total": 20,
+          "acc": 70.0
+        },
+        "single-session-user": {
+          "correct": 16,
+          "total": 20,
+          "acc": 80.0
+        },
+        "temporal-reasoning": {
+          "correct": 9,
+          "total": 20,
+          "acc": 45.0
+        }
+      },
+      "total_calls": 12270,
+      "prompt_tokens": 35324132,
+      "completion_tokens": 1919794,
+      "n_target": 140,
+      "complete": true,
+      "est_base_usd": 6.4812,
+      "judge_prompt_tokens": 55685,
+      "judge_completion_tokens": 143,
+      "est_judge_usd": 0.0141,
+      "errors_count": 0
+    },
+    "llmatms_no_ledger": {
+      "n_total": 140,
+      "correct_total": 93,
+      "Overall": 66.4,
+      "by_stratum": {
+        "abstention": {
+          "correct": 14,
+          "total": 20,
+          "acc": 70.0
+        },
+        "knowledge-update": {
+          "correct": 19,
+          "total": 20,
+          "acc": 95.0
+        },
+        "multi-session": {
+          "correct": 5,
+          "total": 20,
+          "acc": 25.0
+        },
+        "single-session-assistant": {
+          "correct": 16,
+          "total": 20,
+          "acc": 80.0
+        },
+        "single-session-preference": {
+          "correct": 15,
+          "total": 20,
+          "acc": 75.0
+        },
+        "single-session-user": {
+          "correct": 17,
+          "total": 20,
+          "acc": 85.0
+        },
+        "temporal-reasoning": {
+          "correct": 7,
+          "total": 20,
+          "acc": 35.0
+        }
+      },
+      "total_calls": 140,
+      "prompt_tokens": 310097,
+      "completion_tokens": 28574,
+      "n_target": 140,
+      "complete": true,
+      "est_base_usd": 0.0663,
+      "judge_prompt_tokens": 51869,
+      "judge_completion_tokens": 143,
+      "est_judge_usd": 0.0132,
+      "errors_count": 0
+    }
+  }
+}

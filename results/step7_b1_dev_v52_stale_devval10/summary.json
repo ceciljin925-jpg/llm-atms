@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "task": "Step7_B1_Dev_STALE_DevVal10",
+    "base_model": "gpt-5.4-mini",
+    "base_url": "https://api.openai.com/v1",
+    "judge_model": "google/gemini-3.1-flash-lite",
+    "embedding_model": "sentence-transformers/all-minilm-l6-v2",
+    "n_scenarios": 10,
+    "arms": [
+      "v51_full"
+    ],
+    "updated_utc": "2026-12-09T07:23:49.698647+00:00"
+  },
+  "status": "COMPLETE",
+  "arms": {
+    "v51_full": {
+      "n_total": 10,
+      "n_t1": 5,
+      "n_t2": 5,
+      "T1_SR": 60.0,
+      "T1_PR": 80.0,
+      "T1_IPA": 80.0,
+      "T2_SR": 40.0,
+      "T2_PR": 80.0,
+      "T2_IPA": 80.0,
+      "All_SR": 50.0,
+      "All_PR": 80.0,
+      "All_IPA": 80.0,
+      "Overall": 70.0,
+      "total_calls": 89,
+      "prompt_tokens": 240791,
+      "completion_tokens": 12620,
+      "n_target": 10,
+      "complete": true,
+      "est_base_usd": 0.2374,
+      "v5_telemetry": {
+        "mean_suspension_rate_pct": 14.95,
+        "mean_potential_conflict_edges": 0.0,
+        "queries_total": 30,
+        "verifier_triggered_queries": 29,
+        "verifier_trigger_rate_pct": 96.67,
+        "verified_superseded_pairs": 5,
+        "kept_potential_pairs": 1,
+        "dismissed_active_pairs": 3
+      }
+    }
+  },
+  "budget_snapshot": {
+    "spent_usd": 0.2374,
+    "max_usd": null,
+    "total_prompt_tokens": 240791,
+    "total_completion_tokens": 12620
+  }
+}

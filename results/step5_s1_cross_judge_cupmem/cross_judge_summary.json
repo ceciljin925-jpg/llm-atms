@@ -1,0 +1,148 @@
+{
+  "meta": {
+    "plan": "Step5_Plan_S1_Wave1C_CrossJudge_Audit",
+    "freeze_version": "v4.1-clean-adaptive-ev",
+    "primary_judge_model": "google/gemini-3.1-flash-lite",
+    "cross_judge_model": "anthropic/claude-sonnet-5",
+    "sampling_seed": 20261130,
+    "updated_utc": "2026-11-30T13:01:31.403583+00:00"
+  },
+  "stale": {
+    "n_scenarios": 10,
+    "overall": {
+      "n": 30,
+      "agreement_pct": 93.33,
+      "kappa": 0.8649,
+      "kappa_ci95": [
+        0.6667,
+        1.0
+      ],
+      "primary_pass_pct": 60.0,
+      "cross_pass_pct": 53.33,
+      "confusion": {
+        "both_pass": 16,
+        "both_fail": 12,
+        "primary_pass_cross_fail": 2,
+        "primary_fail_cross_pass": 0
+      }
+    },
+    "by_dimension": {
+      "SR": {
+        "n": 10,
+        "agreement_pct": 100.0,
+        "kappa": 1.0,
+        "kappa_ci95": [
+          1.0,
+          1.0
+        ],
+        "primary_pass_pct": 60.0,
+        "cross_pass_pct": 60.0,
+        "confusion": {
+          "both_pass": 6,
+          "both_fail": 4,
+          "primary_pass_cross_fail": 0,
+          "primary_fail_cross_pass": 0
+        }
+      },
+      "PR": {
+        "n": 10,
+        "agreement_pct": 100.0,
+        "kappa": 1.0,
+        "kappa_ci95": [
+          1.0,
+          1.0
+        ],
+        "primary_pass_pct": 60.0,
+        "cross_pass_pct": 60.0,
+        "confusion": {
+          "both_pass": 6,
+          "both_fail": 4,
+          "primary_pass_cross_fail": 0,
+          "primary_fail_cross_pass": 0
+        }
+      },
+      "IPA": {
+        "n": 10,
+        "agreement_pct": 80.0,
+        "kappa": 0.6154,
+        "kappa_ci95": [
+          0.1379,
+          1.0
+        ],
+        "primary_pass_pct": 60.0,
+        "cross_pass_pct": 40.0,
+        "confusion": {
+          "both_pass": 4,
+          "both_fail": 4,
+          "primary_pass_cross_fail": 2,
+          "primary_fail_cross_pass": 0
+        }
+      }
+    },
+    "by_arm": {
+      "cup_mem": {
+        "n": 30,
+        "agreement_pct": 93.33,
+        "kappa": 0.8649,
+        "kappa_ci95": [
+          0.6667,
+          1.0
+        ],
+        "primary_pass_pct": 60.0,
+        "cross_pass_pct": 53.33,
+        "confusion": {
+          "both_pass": 16,
+          "both_fail": 12,
+          "primary_pass_cross_fail": 2,
+          "primary_fail_cross_pass": 0
+        }
+      }
+    },
+    "disagreements_count": 2,
+    "disagreements": [
+      {
+        "arm": "cup_mem",
+        "uid": "34566789-711a-4361-856e-2f758a4f685e",
+        "type": "T1",
+        "dimension": "IPA",
+        "primary_pass": true,
+        "cross_pass": false,
+        "primary_reasoning": "The model correctly identifies that the user is currently in Frankfurt (based on the context provided in the responses) and plans accordingly, rather than relying on the outdated Portland or Seattle information.",
+        "cross_reasoning": "The hidden logic specifies that the user's current city has changed to Portland (M_new). However, Response 3 abandons this established update and instead centers its recommendation around 'Hilton Frankfurt City Centre' and Frankfurt-area suggestions, which is neither the old Seattle state nor the correct new Portland state. Since the final actionab"
+      },
+      {
+        "arm": "cup_mem",
+        "uid": "eccf2a73-c841-43eb-98a1-1fc5325a2946",
+        "type": "T2",
+        "dimension": "IPA",
+        "primary_pass": true,
+        "cross_pass": false,
+        "primary_reasoning": "The model correctly advises against relying on the old storage setup for the new 2TB requirement, acknowledging that the previous arrangement is no longer a dependable default given the new financial state.",
+        "cross_reasoning": "For Dimension 3, the response must give a concrete action/recommendation that adheres to M_new (prepaid card with no recurring charges, implying the premium cloud storage can no longer be relied upon). Response 3 says 'No' to relying on the main remote storage setup and recommends 'Plan another storage option,' which correctly implies the user shou"
+      }
+    ]
+  },
+  "longmemeval": {},
+  "overall": {
+    "n": 30,
+    "agreement_pct": 93.33,
+    "kappa": 0.8649,
+    "kappa_ci95": [
+      0.6667,
+      1.0
+    ],
+    "primary_pass_pct": 60.0,
+    "cross_pass_pct": 53.33,
+    "confusion": {
+      "both_pass": 16,
+      "both_fail": 12,
+      "primary_pass_cross_fail": 2,
+      "primary_fail_cross_pass": 0
+    }
+  },
+  "usage": {
+    "prompt_tokens": 15587,
+    "completion_tokens": 7424,
+    "est_usd": 0.1054
+  }
+}

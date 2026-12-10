@@ -1,0 +1,167 @@
+{
+  "meta": {
+    "base_model": "openai/gpt-5.4-mini",
+    "judge_model": "google/gemini-3.1-flash-lite",
+    "n_cases": 15,
+    "arms": [
+      "flat_hybrid_rag",
+      "user_profile",
+      "llmatms_full",
+      "llmatms_no_and_or",
+      "llmatms_no_rollback",
+      "llmatms_no_ledger"
+    ]
+  },
+  "arms": {
+    "flat_hybrid_rag": {
+      "n_total": 15,
+      "correct": 9,
+      "Overall": 60.0,
+      "by_category": {
+        "multi_turn_chain": {
+          "correct": 3,
+          "total": 5,
+          "acc": 60.0
+        },
+        "or_multi_support": {
+          "correct": 3,
+          "total": 5,
+          "acc": 60.0
+        },
+        "tentative_rollback": {
+          "correct": 3,
+          "total": 5,
+          "acc": 60.0
+        }
+      },
+      "total_calls": 15,
+      "prompt_tokens": 2490,
+      "completion_tokens": 1852
+    },
+    "user_profile": {
+      "n_total": 15,
+      "correct": 15,
+      "Overall": 100.0,
+      "by_category": {
+        "multi_turn_chain": {
+          "correct": 5,
+          "total": 5,
+          "acc": 100.0
+        },
+        "or_multi_support": {
+          "correct": 5,
+          "total": 5,
+          "acc": 100.0
+        },
+        "tentative_rollback": {
+          "correct": 5,
+          "total": 5,
+          "acc": 100.0
+        }
+      },
+      "total_calls": 53,
+      "prompt_tokens": 8463,
+      "completion_tokens": 5187
+    },
+    "llmatms_full": {
+      "n_total": 15,
+      "correct": 15,
+      "Overall": 100.0,
+      "by_category": {
+        "multi_turn_chain": {
+          "correct": 5,
+          "total": 5,
+          "acc": 100.0
+        },
+        "or_multi_support": {
+          "correct": 5,
+          "total": 5,
+          "acc": 100.0
+        },
+        "tentative_rollback": {
+          "correct": 5,
+          "total": 5,
+          "acc": 100.0
+        }
+      },
+      "total_calls": 76,
+      "prompt_tokens": 71331,
+      "completion_tokens": 12907
+    },
+    "llmatms_no_and_or": {
+      "n_total": 15,
+      "correct": 14,
+      "Overall": 93.3,
+      "by_category": {
+        "multi_turn_chain": {
+          "correct": 5,
+          "total": 5,
+          "acc": 100.0
+        },
+        "or_multi_support": {
+          "correct": 4,
+          "total": 5,
+          "acc": 80.0
+        },
+        "tentative_rollback": {
+          "correct": 5,
+          "total": 5,
+          "acc": 100.0
+        }
+      },
+      "total_calls": 15,
+      "prompt_tokens": 11484,
+      "completion_tokens": 2356
+    },
+    "llmatms_no_rollback": {
+      "n_total": 15,
+      "correct": 15,
+      "Overall": 100.0,
+      "by_category": {
+        "multi_turn_chain": {
+          "correct": 5,
+          "total": 5,
+          "acc": 100.0
+        },
+        "or_multi_support": {
+          "correct": 5,
+          "total": 5,
+          "acc": 100.0
+        },
+        "tentative_rollback": {
+          "correct": 5,
+          "total": 5,
+          "acc": 100.0
+        }
+      },
+      "total_calls": 15,
+      "prompt_tokens": 11996,
+      "completion_tokens": 2308
+    },
+    "llmatms_no_ledger": {
+      "n_total": 15,
+      "correct": 12,
+      "Overall": 80.0,
+      "by_category": {
+        "multi_turn_chain": {
+          "correct": 4,
+          "total": 5,
+          "acc": 80.0
+        },
+        "or_multi_support": {
+          "correct": 4,
+          "total": 5,
+          "acc": 80.0
+        },
+        "tentative_rollback": {
+          "correct": 4,
+          "total": 5,
+          "acc": 80.0
+        }
+      },
+      "total_calls": 15,
+      "prompt_tokens": 9879,
+      "completion_tokens": 2173
+    }
+  }
+}

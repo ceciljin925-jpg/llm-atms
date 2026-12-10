@@ -1,0 +1,49 @@
+{
+  "meta": {
+    "plan": "Step5_Plan_S1_STALE",
+    "freeze_version": "v4.1-clean-adaptive-ev",
+    "subset": "cup_mem_20",
+    "s1_manifest_sha256": "ca1799eee87bed32dfea02b178b172524e742926f04f3345a823f34c1b89f8ea",
+    "base_model": "openai/gpt-5.4-mini",
+    "base_url": "https://openrouter.ai/api/v1",
+    "judge_model": "google/gemini-3.1-flash-lite",
+    "embedding_model": "sentence-transformers/all-minilm-l6-v2",
+    "aux_base_url": "https://openrouter.ai/api/v1",
+    "session_mode": "full",
+    "n_scenarios_target": 20,
+    "n_t1_target": 10,
+    "n_t2_target": 10,
+    "arms": [
+      "cup_mem"
+    ],
+    "updated_utc": "2026-11-30T13:00:57.348258+00:00"
+  },
+  "status": "COMPLETE",
+  "arms": {
+    "cup_mem": {
+      "n_total": 20,
+      "n_t1": 10,
+      "n_t2": 10,
+      "T1_SR": 90.0,
+      "T1_PR": 70.0,
+      "T1_IPA": 60.0,
+      "T2_SR": 30.0,
+      "T2_PR": 50.0,
+      "T2_IPA": 50.0,
+      "All_SR": 60.0,
+      "All_PR": 60.0,
+      "All_IPA": 55.0,
+      "Overall": 58.3,
+      "total_calls": 17737,
+      "prompt_tokens": 57523375,
+      "completion_tokens": 2605010,
+      "n_target": 20,
+      "complete": true,
+      "est_base_usd": 54.8651,
+      "judge_prompt_tokens": 20675,
+      "judge_completion_tokens": 3491,
+      "est_judge_usd": 0.0104,
+      "errors_count": 0
+    }
+  }
+}

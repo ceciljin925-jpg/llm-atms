@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.0",
+  "benchmark": "Step7_E3_RQ2_45_LongDistractor",
+  "seed": 20261201,
+  "distractor_source": "data/LongMemEval/dev_71.json (non-answer sessions only, ZERO 429 holdout touch)",
+  "n_cases": 45,
+  "by_category": {
+    "or_multi_support": 15,
+    "tentative_rollback": 15,
+    "multi_turn_chain": 15
+  },
+  "distractors_per_case": 18,
+  "max_turns_per_distractor": 6,
+  "file_sha256": "f54c7fee561b4e709532dc0d703f10ce29e1888e2f6454bb72bfe4fbf13adbca",
+  "file_size_mb": 2.04
+}

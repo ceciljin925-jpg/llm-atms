@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "task": "Step7_B2b_Official_Mem0_STALE_N60_gpt54mini",
+    "mem0_version": "2.2.1",
+    "base_model": "gpt-5.4-mini",
+    "base_url": "https://api.openai.com/v1",
+    "judge_model": "google/gemini-3.1-flash-lite",
+    "embedding_model": "sentence-transformers/all-minilm-l6-v2",
+    "equal_readout_token_budget": 1800,
+    "updated_utc": "2026-12-09T09:03:40.533920+00:00"
+  },
+  "status": "COMPLETE",
+  "budget_snapshot": {
+    "spent_usd": 34.2713,
+    "max_usd": null,
+    "total_prompt_tokens": 35541768,
+    "total_completion_tokens": 1692207
+  },
+  "arms": {
+    "mem0": {
+      "n_total": 60,
+      "n_t1": 30,
+      "n_t2": 30,
+      "T1_SR": 43.3,
+      "T1_PR": 3.3,
+      "T1_IPA": 46.7,
+      "T2_SR": 13.3,
+      "T2_PR": 0.0,
+      "T2_IPA": 6.7,
+      "All_SR": 28.3,
+      "All_PR": 1.7,
+      "All_IPA": 26.7,
+      "Overall": 18.9,
+      "total_calls": 3180,
+      "prompt_tokens": 35541768,
+      "completion_tokens": 1692207,
+      "n_target": 60,
+      "complete": true,
+      "est_base_usd": 34.2713
+    }
+  }
+}

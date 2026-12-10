@@ -1,0 +1,68 @@
+{
+  "meta": {
+    "task": "Step7_E2_Official_Mem0_lme_n140",
+    "mem0_version": "2.2.1",
+    "base_model": "qwen/qwen3-235b-a22b-2507",
+    "judge_model": "google/gemini-3.1-flash-lite",
+    "embedding_model": "sentence-transformers/all-minilm-l6-v2",
+    "equal_readout_token_budget": 1800,
+    "updated_utc": "2026-12-01T18:28:28.523288+00:00"
+  },
+  "status": "COMPLETE",
+  "budget_snapshot": {
+    "spent_usd": 13.4531,
+    "max_usd": 13.5,
+    "total_prompt_tokens": 76230944,
+    "total_completion_tokens": 3470473
+  },
+  "arms": {
+    "mem0": {
+      "n_total": 140,
+      "correct_total": 90,
+      "Overall": 64.3,
+      "by_stratum": {
+        "abstention": {
+          "correct": 16,
+          "total": 20,
+          "acc": 80.0
+        },
+        "knowledge-update": {
+          "correct": 18,
+          "total": 20,
+          "acc": 90.0
+        },
+        "multi-session": {
+          "correct": 8,
+          "total": 20,
+          "acc": 40.0
+        },
+        "single-session-assistant": {
+          "correct": 13,
+          "total": 20,
+          "acc": 65.0
+        },
+        "single-session-preference": {
+          "correct": 14,
+          "total": 20,
+          "acc": 70.0
+        },
+        "single-session-user": {
+          "correct": 15,
+          "total": 20,
+          "acc": 75.0
+        },
+        "temporal-reasoning": {
+          "correct": 6,
+          "total": 20,
+          "acc": 30.0
+        }
+      },
+      "total_calls": 6881,
+      "prompt_tokens": 76192136,
+      "completion_tokens": 3470331,
+      "n_target": 140,
+      "complete": true,
+      "est_base_usd": 13.4432
+    }
+  }
+}

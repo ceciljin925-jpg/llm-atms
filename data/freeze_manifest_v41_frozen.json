@@ -1,0 +1,81 @@
+{
+  "schema_version": "1.0",
+  "method_version": "v4.1-clean-adaptive-ev",
+  "generated_utc": "2026-11-29T18:34:45.618612+00:00",
+  "status": "FROZEN_FOR_CONFIRMATION",
+  "frozen_models": {
+    "primary_base_model": "openai/gpt-5.4-mini",
+    "primary_embedding_model": "sentence-transformers/all-minilm-l6-v2",
+    "primary_judge_model": "google/gemini-3.1-flash-lite",
+    "cross_judge_audit_model": "anthropic/claude-sonnet-5",
+    "lightweight_writer_diagnostic_only": "openai/gpt-5.4-nano"
+  },
+  "config_defaults": {
+    "ablation": {
+      "disable_bipartite_index": false,
+      "disable_and_or_clauses": false,
+      "disable_tentative_rollback": false,
+      "disable_constraint_ledger": false,
+      "max_preconditions_per_memory": 3
+    },
+    "budget": {
+      "total_readout_token_budget": 1800,
+      "max_ledger_token_budget": 550,
+      "max_ledger_entries": 12,
+      "channel1_top_k": 6,
+      "history_top_k": 10,
+      "evidence_snippet_chars": 520,
+      "chars_per_token_estimate": 4.0
+    },
+    "embedding_merge_threshold": 0.92,
+    "embedding_borderline_min": 0.48,
+    "embedding_candidate_top_k": 3,
+    "use_llm_merge_confirmation": true,
+    "channel1_min_memory_sim": 0.18,
+    "channel1_min_evidence_dense_sim": 0.28,
+    "allow_remote_api_calls": false
+  },
+  "prompt_sha256": {
+    "EXTRACTOR_SYSTEM_PROMPT": "3f8e5ed94ff940a49a62ddb5cf89ead6037aef265d8ca271a5666bfa7fdf0a85",
+    "MERGE_CONFIRM_SYSTEM_PROMPT": "e9f3427a1fafc926809559d1b4de9a0506a62544061a183aa67a5121aa66b207",
+    "CONFLICT_AUDIT_SYSTEM_PROMPT": "0daae7fd040427556340cf49da62268a58678f6e047207862aecf84893a5de05",
+    "CONSTRAINT_ROUTER_SYSTEM_PROMPT": "42d492c87d32af48b13e87db173c3dc9ed67c8a055e13076a2fc148645c44be0",
+    "ANSWER_SYSTEM_PROMPT": "060243d2436c339f830039a3b9c12774163559a19bc9a01a689d2ad77eb52802"
+  },
+  "source_file_sha256": {
+    "llm_atms/__init__.py": "af8d52bee46e5c9bcd0d6aee88836241a1b5792e467a779b5bca791d2b2dc2d9",
+    "llm_atms/baselines.py": "460b528791633d79937ed0a4c892af6d97ceb945b2b0d1131cd74450c108e4bf",
+    "llm_atms/config.py": "d4ce396759b788aab4d826174f5ecc67361a6ec02ab4ac3193aebdba79f0c8d1",
+    "llm_atms/layer1_evidence.py": "b174d569e6fddf73999aecb9b0d0d618f073de1b61ca9c0865d27541425093e2",
+    "llm_atms/layer2_extractor.py": "4a58df2463ae8c34f307f8464f7f658b6e7c73ceea0137033508d4a01c041300",
+    "llm_atms/layer3_atms.py": "5530645091d6fe100980e13bf20eed1e06160c5b1f6d10fcc66fa72c7a974a86",
+    "llm_atms/layer4_readout.py": "2eb9f669c5bd52290640c6c3233c57c321c9cb88430a290185e9dd85f1915caa",
+    "llm_atms/llm_client.py": "f624f358800e8ed278c12e5a35567e3d0621187552e61a64292112a1bb570abb",
+    "llm_atms/models.py": "f2f7af8b052375cbb30ee41d7ea67031f45cc6d905c0ab11c56fdc3956733bfd",
+    "llm_atms/nl_stress_cases.py": "5c9cbe8a3271af5244eddbd2606649c94e9c15d988ba39f8cb9e6748cd956269",
+    "llm_atms/pipeline.py": "b6594a4cf5f93f8eac8fc3da20e770711416db2cafa1a58535aacbe3b1e0501a",
+    "llm_atms/stress_suite.py": "559987c03d47a69c4c8c550f0df580b10ca0869fc67414fd951ce920f61359be",
+    "scripts/analyze_step3a_results.py": "621bd7fd5170c5b9325cdd311f4dde5bfc55445981b8232a9951395fc30796ad",
+    "scripts/analyze_step4a_results.py": "92ad0daf20b7b3f18739771649a06f627b45bdd42bd35871363ca57e563f9fe2",
+    "scripts/analyze_step4b_results.py": "b536e2971929e50be7709e0920c091daa6a5473214e924a065efed8586b44306",
+    "scripts/generate_freeze_manifest.py": "d269de5d9c6e1fc62dde8fad40b1b6d252fb63711c028c9273da71b29801bd84",
+    "scripts/prepare_longmemeval_dev71.py": "3b278b788c4bb2d85a55dc4cb149f286e352540bf33b3104a4055a635816bc8b",
+    "scripts/prepare_stale_split.py": "25dac9965fe1e03392e241e4f3b3bd54362d77c0a9ba4fa0797097cbf3eb644f",
+    "scripts/run_longmemeval_dev_eval.py": "a2f93125cba4db1f550fa4c338dec12e8e4b36be6c3b2fd16bd61f06aa518e6e",
+    "scripts/run_offline_stress_check.py": "537dd49d68c45f006a7d62774d0803d10c726000fffc48d6049afe3319fff05c",
+    "scripts/run_rq2_nl_stress.py": "3bc019c66dd0bb4550d2d2f7b6921a0b4afc73e1b5a60bcd3c4775976e688720",
+    "scripts/run_step3a_dev_eval.py": "587370f80947d4a571314b808a6d577bd74fffd9aa78adf8f7cafda4cafeab8b"
+  },
+  "split_manifest_sha256": {
+    "stale_split_manifest": "0c04d7e45532ccd8f2893164d201324428b9a1476290506f2ecb590688791402",
+    "lme_development_ids": "b9943ebb93c602b86c509c199c5d720f83c69d7436be7161d5dc349d438a9ef1",
+    "lme_holdout_ids": "b7918c1c85715e35399b9e43796868aaad32555620117904f1e148d51c440c0c"
+  },
+  "statistical_protocol": {
+    "bootstrap_resamples": 10000,
+    "bootstrap_seed": 20261130,
+    "stale_unit": "scenario_uid",
+    "longmemeval_unit": "source_group_id",
+    "equal_readout_token_budget": 1800
+  }
+}

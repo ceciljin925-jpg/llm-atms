@@ -1,0 +1,41 @@
+{
+  "meta": {
+    "task": "Step7_E2_Official_Mem0_stale_n60",
+    "mem0_version": "2.2.1",
+    "base_model": "qwen/qwen3-235b-a22b-2507",
+    "judge_model": "google/gemini-3.1-flash-lite",
+    "embedding_model": "sentence-transformers/all-minilm-l6-v2",
+    "equal_readout_token_budget": 1800,
+    "updated_utc": "2026-12-01T15:39:24.886954+00:00"
+  },
+  "status": "COMPLETE",
+  "budget_snapshot": {
+    "spent_usd": 6.8502,
+    "max_usd": 7.5,
+    "total_prompt_tokens": 37145853,
+    "total_completion_tokens": 2027201
+  },
+  "arms": {
+    "mem0": {
+      "n_total": 60,
+      "n_t1": 30,
+      "n_t2": 30,
+      "T1_SR": 56.7,
+      "T1_PR": 6.7,
+      "T1_IPA": 43.3,
+      "T2_SR": 23.3,
+      "T2_PR": 3.3,
+      "T2_IPA": 23.3,
+      "All_SR": 40.0,
+      "All_PR": 5.0,
+      "All_IPA": 33.3,
+      "Overall": 26.1,
+      "total_calls": 3180,
+      "prompt_tokens": 36971110,
+      "completion_tokens": 2014656,
+      "n_target": 60,
+      "complete": true,
+      "est_base_usd": 6.7877
+    }
+  }
+}

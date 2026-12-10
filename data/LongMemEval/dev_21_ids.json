@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0",
+  "purpose": "Step 4A stratified LongMemEval-S Dev-21 pilot (3 per stratum x 7 strata, zero holdout exposure)",
+  "source_dev_manifest_sha256": "2ec1461689ef79873c84e24242c51cd416fc0b5caf529cf79ed2746b8f3d9fb6",
+  "count": 21,
+  "strata_counts": {
+    "single-session-user": 3,
+    "single-session-assistant": 3,
+    "single-session-preference": 3,
+    "multi-session": 3,
+    "temporal-reasoning": 3,
+    "knowledge-update": 3,
+    "abstention": 3
+  },
+  "question_ids": [
+    "001be529",
+    "29f2956b",
+    "36580ce8",
+    "18dcd5a5",
+    "2bf43736",
+    "3249768e",
+    "07b6f563",
+    "09d032c9",
+    "0a34ad58",
+    "2788b940",
+    "4f54b7c9",
+    "81507db6",
+    "6613b389",
+    "982b5123",
+    "dcfa8644",
+    "01493427",
+    "031748ae",
+    "5831f84d",
+    "031748ae_abs",
+    "29f2956b_abs",
+    "982b5123_abs"
+  ]
+}

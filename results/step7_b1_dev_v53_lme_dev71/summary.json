@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "task": "Step7_B1_Dev_lme_dev71_replay",
+    "base_model": "gpt-5.4-mini",
+    "judge_model": "google/gemini-3.1-flash-lite",
+    "n_target": 71,
+    "updated_utc": "2026-12-09T07:32:26.916870+00:00"
+  },
+  "status": "COMPLETE",
+  "budget_snapshot": {
+    "spent_usd": 0.3298,
+    "max_usd": null,
+    "total_prompt_tokens": 368940,
+    "total_completion_tokens": 11796
+  },
+  "arms": {
+    "v5_readtime_only": {
+      "n_total": 71,
+      "correct_total": 49,
+      "Overall": 69.0,
+      "by_stratum": {
+        "abstention": {
+          "correct": 7,
+          "total": 7,
+          "acc": 100.0
+        },
+        "knowledge-update": {
+          "correct": 10,
+          "total": 11,
+          "acc": 90.9
+        },
+        "multi-session": {
+          "correct": 5,
+          "total": 11,
+          "acc": 45.5
+        },
+        "single-session-assistant": {
+          "correct": 5,
+          "total": 10,
+          "acc": 50.0
+        },
+        "single-session-preference": {
+          "correct": 6,
+          "total": 10,
+          "acc": 60.0
+        },
+        "single-session-user": {
+          "correct": 10,
+          "total": 11,
+          "acc": 90.9
+        },
+        "temporal-reasoning": {
+          "correct": 6,
+          "total": 11,
+          "acc": 54.5
+        }
+      },
+      "total_calls": 179,
+      "prompt_tokens": 368940,
+      "completion_tokens": 11796,
+      "n_target": 71,
+      "complete": true,
+      "est_base_usd": 0.3298,
+      "v5_telemetry": {
+        "mean_suspension_rate_pct": 12.17,
+        "mean_potential_conflict_edges": 0.0,
+        "queries_total": 71,
+        "verifier_triggered_queries": 37,
+        "verifier_trigger_rate_pct": 52.11,
+        "verified_superseded_pairs": 0,
+        "kept_potential_pairs": 0,
+        "dismissed_active_pairs": 6
+      }
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "meta": {
+    "base_model": "openai/gpt-5.4-mini",
+    "judge_model": "google/gemini-3.1-flash-lite",
+    "n_questions": 21,
+    "subset_manifest": "data/LongMemEval/dev_21_ids.json",
+    "arms": [
+      "llmatms_full"
+    ]
+  },
+  "arms": {
+    "llmatms_full": {
+      "n_total": 21,
+      "correct_total": 14,
+      "Overall": 66.7,
+      "by_stratum": {
+        "abstention": {
+          "correct": 3,
+          "total": 3,
+          "acc": 100.0
+        },
+        "knowledge-update": {
+          "correct": 3,
+          "total": 3,
+          "acc": 100.0
+        },
+        "multi-session": {
+          "correct": 2,
+          "total": 3,
+          "acc": 66.7
+        },
+        "single-session-assistant": {
+          "correct": 1,
+          "total": 3,
+          "acc": 33.3
+        },
+        "single-session-preference": {
+          "correct": 1,
+          "total": 3,
+          "acc": 33.3
+        },
+        "single-session-user": {
+          "correct": 3,
+          "total": 3,
+          "acc": 100.0
+        },
+        "temporal-reasoning": {
+          "correct": 1,
+          "total": 3,
+          "acc": 33.3
+        }
+      },
+      "total_calls": 42,
+      "prompt_tokens": 85490,
+      "completion_tokens": 2458
+    }
+  }
+}

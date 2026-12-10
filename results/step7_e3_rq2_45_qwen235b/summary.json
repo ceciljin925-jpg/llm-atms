@@ -1,0 +1,189 @@
+{
+  "meta": {
+    "task": "Step7_E3_RQ2_45_LongDistractor",
+    "freeze_version": "v4.1-clean-adaptive-ev",
+    "base_model": "qwen/qwen3-235b-a22b-2507",
+    "judge_model": "google/gemini-3.1-flash-lite",
+    "embedding_model": "sentence-transformers/all-minilm-l6-v2",
+    "n_cases": 45,
+    "arms": [
+      "flat_hybrid_rag",
+      "user_profile",
+      "llmatms_full",
+      "llmatms_no_and_or",
+      "llmatms_no_rollback",
+      "llmatms_no_ledger"
+    ],
+    "updated_utc": "2026-12-01T09:11:01.715054+00:00"
+  },
+  "arms": {
+    "flat_hybrid_rag": {
+      "n_total": 45,
+      "complete": true,
+      "correct": 34,
+      "Overall": 75.6,
+      "by_category": {
+        "multi_turn_chain": {
+          "correct": 11,
+          "total": 15,
+          "acc": 73.3
+        },
+        "or_multi_support": {
+          "correct": 11,
+          "total": 15,
+          "acc": 73.3
+        },
+        "tentative_rollback": {
+          "correct": 12,
+          "total": 15,
+          "acc": 80.0
+        }
+      },
+      "total_calls": 45,
+      "prompt_tokens": 69806,
+      "completion_tokens": 10353,
+      "est_base_usd": 0.0181
+    },
+    "user_profile": {
+      "n_total": 45,
+      "complete": true,
+      "correct": 33,
+      "Overall": 73.3,
+      "by_category": {
+        "multi_turn_chain": {
+          "correct": 11,
+          "total": 15,
+          "acc": 73.3
+        },
+        "or_multi_support": {
+          "correct": 11,
+          "total": 15,
+          "acc": 73.3
+        },
+        "tentative_rollback": {
+          "correct": 11,
+          "total": 15,
+          "acc": 73.3
+        }
+      },
+      "total_calls": 968,
+      "prompt_tokens": 525872,
+      "completion_tokens": 324604,
+      "est_base_usd": 0.3333
+    },
+    "llmatms_full": {
+      "n_total": 45,
+      "complete": true,
+      "correct": 35,
+      "Overall": 77.8,
+      "by_category": {
+        "multi_turn_chain": {
+          "correct": 12,
+          "total": 15,
+          "acc": 80.0
+        },
+        "or_multi_support": {
+          "correct": 11,
+          "total": 15,
+          "acc": 73.3
+        },
+        "tentative_rollback": {
+          "correct": 12,
+          "total": 15,
+          "acc": 80.0
+        }
+      },
+      "total_calls": 1411,
+      "prompt_tokens": 2080455,
+      "completion_tokens": 167477,
+      "est_base_usd": 0.4252
+    },
+    "llmatms_no_and_or": {
+      "n_total": 45,
+      "complete": true,
+      "correct": 37,
+      "Overall": 82.2,
+      "by_category": {
+        "multi_turn_chain": {
+          "correct": 13,
+          "total": 15,
+          "acc": 86.7
+        },
+        "or_multi_support": {
+          "correct": 12,
+          "total": 15,
+          "acc": 80.0
+        },
+        "tentative_rollback": {
+          "correct": 12,
+          "total": 15,
+          "acc": 80.0
+        }
+      },
+      "total_calls": 49,
+      "prompt_tokens": 83712,
+      "completion_tokens": 13852,
+      "est_base_usd": 0.0228
+    },
+    "llmatms_no_rollback": {
+      "n_total": 45,
+      "complete": true,
+      "correct": 36,
+      "Overall": 80.0,
+      "by_category": {
+        "multi_turn_chain": {
+          "correct": 13,
+          "total": 15,
+          "acc": 86.7
+        },
+        "or_multi_support": {
+          "correct": 12,
+          "total": 15,
+          "acc": 80.0
+        },
+        "tentative_rollback": {
+          "correct": 11,
+          "total": 15,
+          "acc": 73.3
+        }
+      },
+      "total_calls": 50,
+      "prompt_tokens": 85117,
+      "completion_tokens": 13109,
+      "est_base_usd": 0.0224
+    },
+    "llmatms_no_ledger": {
+      "n_total": 45,
+      "complete": true,
+      "correct": 32,
+      "Overall": 71.1,
+      "by_category": {
+        "multi_turn_chain": {
+          "correct": 9,
+          "total": 15,
+          "acc": 60.0
+        },
+        "or_multi_support": {
+          "correct": 11,
+          "total": 15,
+          "acc": 73.3
+        },
+        "tentative_rollback": {
+          "correct": 12,
+          "total": 15,
+          "acc": 80.0
+        }
+      },
+      "total_calls": 45,
+      "prompt_tokens": 84703,
+      "completion_tokens": 12985,
+      "est_base_usd": 0.0222
+    }
+  },
+  "budget_snapshot": {
+    "spent_usd": 0.904,
+    "max_usd": 5.0,
+    "total_prompt_tokens": 3075705,
+    "total_completion_tokens": 557987
+  }
+}

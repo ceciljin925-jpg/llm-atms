@@ -1,0 +1,50 @@
+{
+  "meta": {
+    "task": "Step7_BonusA1_V5_S1_STALE_N60_Replay",
+    "v5_freeze_verified": {
+      "status": "VERIFIED_100_PCT",
+      "method_version": "v5-tristate-conflict-verify",
+      "v5_files_verified": 7,
+      "v5_prompts_verified": 3,
+      "v41_status": "VERIFIED_100_PCT"
+    },
+    "base_model": "gpt-5.4-mini",
+    "judge_model": "google/gemini-3.1-flash-lite",
+    "source_cache_dir": "./runs/step5_s1_stale_n60/.extraction_cache",
+    "updated_utc": "2026-12-09T16:21:43.717900+00:00"
+  },
+  "status": "COMPLETE",
+  "arms": {
+    "v5_full": {
+      "n_total": 60,
+      "n_t1": 30,
+      "n_t2": 30,
+      "T1_SR": 70.0,
+      "T1_PR": 66.7,
+      "T1_IPA": 63.3,
+      "T2_SR": 56.7,
+      "T2_PR": 56.7,
+      "T2_IPA": 50.0,
+      "All_SR": 63.3,
+      "All_PR": 61.7,
+      "All_IPA": 56.7,
+      "Overall": 60.6,
+      "total_calls": 532,
+      "prompt_tokens": 1593819,
+      "completion_tokens": 161694,
+      "n_target": 60,
+      "complete": true,
+      "est_base_usd": 1.923,
+      "v5_telemetry": {
+        "mean_suspension_rate_pct": 17.34,
+        "mean_potential_conflict_edges": 0.0,
+        "queries_total": 180,
+        "verifier_triggered_queries": 172,
+        "verifier_trigger_rate_pct": 95.56,
+        "verified_superseded_pairs": 66,
+        "kept_potential_pairs": 1,
+        "dismissed_active_pairs": 0
+      }
+    }
+  }
+}

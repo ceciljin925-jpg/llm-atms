@@ -1,0 +1,33 @@
+{
+  "meta": {
+    "base_model": "openai/gpt-5.4-mini",
+    "judge_model": "google/gemini-3.1-flash-lite",
+    "session_mode": "full",
+    "n_scenarios": 10,
+    "n_t1": 5,
+    "n_t2": 5,
+    "arms": [
+      "cup_mem"
+    ]
+  },
+  "arms": {
+    "cup_mem": {
+      "n_total": 10,
+      "n_t1": 5,
+      "n_t2": 5,
+      "T1_SR": 80.0,
+      "T1_PR": 60.0,
+      "T1_IPA": 60.0,
+      "T2_SR": 60.0,
+      "T2_PR": 80.0,
+      "T2_IPA": 100.0,
+      "All_SR": 70.0,
+      "All_PR": 70.0,
+      "All_IPA": 80.0,
+      "Overall": 73.3,
+      "total_calls": 8916,
+      "prompt_tokens": 28920284,
+      "completion_tokens": 1293970
+    }
+  }
+}

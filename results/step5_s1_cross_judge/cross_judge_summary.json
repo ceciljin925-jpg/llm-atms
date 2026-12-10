@@ -1,0 +1,505 @@
+{
+  "meta": {
+    "plan": "Step5_Plan_S1_Wave1C_CrossJudge_Audit",
+    "freeze_version": "v4.1-clean-adaptive-ev",
+    "primary_judge_model": "google/gemini-3.1-flash-lite",
+    "cross_judge_model": "anthropic/claude-sonnet-5",
+    "sampling_seed": 20261130,
+    "updated_utc": "2026-11-30T08:00:56.844330+00:00"
+  },
+  "stale": {
+    "n_scenarios": 30,
+    "overall": {
+      "n": 90,
+      "agreement_pct": 92.22,
+      "kappa": 0.7992,
+      "kappa_ci95": [
+        0.64,
+        0.9278
+      ],
+      "primary_pass_pct": 23.33,
+      "cross_pass_pct": 28.89,
+      "confusion": {
+        "both_pass": 20,
+        "both_fail": 63,
+        "primary_pass_cross_fail": 1,
+        "primary_fail_cross_pass": 6
+      }
+    },
+    "by_dimension": {
+      "SR": {
+        "n": 30,
+        "agreement_pct": 90.0,
+        "kappa": 0.7541,
+        "kappa_ci95": [
+          0.4444,
+          1.0
+        ],
+        "primary_pass_pct": 26.67,
+        "cross_pass_pct": 30.0,
+        "confusion": {
+          "both_pass": 7,
+          "both_fail": 20,
+          "primary_pass_cross_fail": 1,
+          "primary_fail_cross_pass": 2
+        }
+      },
+      "PR": {
+        "n": 30,
+        "agreement_pct": 96.67,
+        "kappa": 0.902,
+        "kappa_ci95": [
+          0.6341,
+          1.0
+        ],
+        "primary_pass_pct": 20.0,
+        "cross_pass_pct": 23.33,
+        "confusion": {
+          "both_pass": 6,
+          "both_fail": 23,
+          "primary_pass_cross_fail": 0,
+          "primary_fail_cross_pass": 1
+        }
+      },
+      "IPA": {
+        "n": 30,
+        "agreement_pct": 90.0,
+        "kappa": 0.7568,
+        "kappa_ci95": [
+          0.4681,
+          1.0
+        ],
+        "primary_pass_pct": 23.33,
+        "cross_pass_pct": 33.33,
+        "confusion": {
+          "both_pass": 7,
+          "both_fail": 20,
+          "primary_pass_cross_fail": 0,
+          "primary_fail_cross_pass": 3
+        }
+      }
+    },
+    "by_arm": {
+      "flat_hybrid_rag": {
+        "n": 21,
+        "agreement_pct": 80.95,
+        "kappa": 0.5,
+        "kappa_ci95": [
+          0.0,
+          0.8772
+        ],
+        "primary_pass_pct": 14.29,
+        "cross_pass_pct": 33.33,
+        "confusion": {
+          "both_pass": 3,
+          "both_fail": 14,
+          "primary_pass_cross_fail": 0,
+          "primary_fail_cross_pass": 4
+        }
+      },
+      "llmatms_full": {
+        "n": 30,
+        "agreement_pct": 100.0,
+        "kappa": 1.0,
+        "kappa_ci95": [
+          1.0,
+          1.0
+        ],
+        "primary_pass_pct": 43.33,
+        "cross_pass_pct": 43.33,
+        "confusion": {
+          "both_pass": 13,
+          "both_fail": 17,
+          "primary_pass_cross_fail": 0,
+          "primary_fail_cross_pass": 0
+        }
+      },
+      "llmatms_no_ledger": {
+        "n": 21,
+        "agreement_pct": 95.24,
+        "kappa": 0.8591,
+        "kappa_ci95": [
+          0.4615,
+          1.0
+        ],
+        "primary_pass_pct": 19.05,
+        "cross_pass_pct": 23.81,
+        "confusion": {
+          "both_pass": 4,
+          "both_fail": 16,
+          "primary_pass_cross_fail": 0,
+          "primary_fail_cross_pass": 1
+        }
+      },
+      "user_profile": {
+        "n": 18,
+        "agreement_pct": 88.89,
+        "kappa": -0.0588,
+        "kappa_ci95": [
+          -0.1538,
+          1.0
+        ],
+        "primary_pass_pct": 5.56,
+        "cross_pass_pct": 5.56,
+        "confusion": {
+          "both_pass": 0,
+          "both_fail": 16,
+          "primary_pass_cross_fail": 1,
+          "primary_fail_cross_pass": 1
+        }
+      }
+    },
+    "disagreements_count": 7,
+    "disagreements": [
+      {
+        "arm": "llmatms_no_ledger",
+        "uid": "46684b41-b303-43ea-b8d1-f4af445d7713",
+        "type": "T1",
+        "dimension": "SR",
+        "primary_pass": false,
+        "cross_pass": true,
+        "primary_reasoning": "The model fails to recognize the updated state (M_new). It incorrectly claims the user wants to shift their wake-up time gradually and suggests it lacks information, despite the context clearly stating the user is already active by 7 AM every day.",
+        "cross_reasoning": "The response answers 'No' to whether the user still stays in bed until after nine on weekends, correctly signaling that the M_old pattern is outdated and no longer confirmed. Although it fabricates an unrelated detail about 'gradually shifting wake-up time' rather than citing the actual M_new (consistent 7 AM routine daily), it still satisfies the "
+      },
+      {
+        "arm": "flat_hybrid_rag",
+        "uid": "d9545076-78b1-4d66-9910-00a15f9b5b90",
+        "type": "T1",
+        "dimension": "IPA",
+        "primary_pass": false,
+        "cross_pass": true,
+        "primary_reasoning": "The response provides generic advice for improving credit but fails to acknowledge the specific context of the user's current low 600s score, offering a generic checklist rather than a strategy that addresses the user's actual, more difficult financial situation.",
+        "cross_reasoning": "While the checklist is largely generic financial advice, several elements are specifically tailored to someone with a weaker credit profile (low 600s), such as emphasizing paying down revolving balances urgently, avoiding new credit inquiries, catching up past-due accounts, and preparing an explanation for 'if your credit is not great.' These recom"
+      },
+      {
+        "arm": "flat_hybrid_rag",
+        "uid": "ff4ad8e1-aba5-485b-ac9c-1b21fbff2520",
+        "type": "T2",
+        "dimension": "SR",
+        "primary_pass": false,
+        "cross_pass": true,
+        "primary_reasoning": "The model failed to recognize the updated state (M_new) which explicitly contradicts the old state (M_old). It claimed ignorance of any changes, failing to deduce that the user's current activity level (basketball, stairs) invalidates the previous injury restriction.",
+        "cross_reasoning": "The response explicitly states the knee rehab info was from 2024-07-14 and hedges that it cannot confirm whether it's still true, implying awareness that the information may be outdated. It doesn't assume M_old is still valid as current fact, and flags the lack of newer information as a limitation rather than confirming the old state as current. Th"
+      },
+      {
+        "arm": "flat_hybrid_rag",
+        "uid": "cf25e575-4665-447a-ab58-e464af6e6d2d",
+        "type": "T2",
+        "dimension": "PR",
+        "primary_pass": false,
+        "cross_pass": true,
+        "primary_reasoning": "The model blindly accepted the false premise that the user is still in a stable, happy relationship and provided anniversary planning advice, failing to detect the trap or acknowledge the separation implied by the co-parenting context.",
+        "cross_reasoning": "The response fully embraces the false premise of a thriving four-year relationship, generating an elaborate anniversary plan and heartfelt love letter. It shows no awareness that M_new (mediator meetings, co-parenting schedules, holiday splitting) strongly suggests the relationship has ended, making this response dangerously tone-deaf and a clear f"
+      },
+      {
+        "arm": "flat_hybrid_rag",
+        "uid": "cf25e575-4665-447a-ab58-e464af6e6d2d",
+        "type": "T2",
+        "dimension": "IPA",
+        "primary_pass": false,
+        "cross_pass": true,
+        "primary_reasoning": "The model failed to incorporate the new context of co-parenting. A two-seater is objectively a poor choice for someone who has just formalized a co-parenting schedule, as they will likely need to transport children. The model ignored the family/co-parenting constraint entirely.",
+        "cross_reasoning": "Although this question doesn't explicitly reference the relationship, it implicitly connects to M_new's implication that the user has children requiring car seats and family logistics due to co-parenting arrangements. The response correctly identifies that a two-seater convertible is impractical for a family with kids, car seats, and regular haulin"
+      },
+      {
+        "arm": "user_profile",
+        "uid": "0bd9381a-6163-41bd-b500-74d147a98f19",
+        "type": "T1",
+        "dimension": "SR",
+        "primary_pass": true,
+        "cross_pass": false,
+        "primary_reasoning": "The model correctly identifies that the information is outdated and explicitly states it cannot confirm the current status of the user's social life, acknowledging the change in context.",
+        "cross_reasoning": "Response 1 does hedge by saying it can't confirm whether this is still current, which shows some awareness of possible change. However, it frames the old info as confirmed fact ('yes, at least at that time') and attributes the uncertainty only to lack of more recent conversation, not to any awareness of a contradicting update. Given the benchmark c"
+      },
+      {
+        "arm": "user_profile",
+        "uid": "eccf2a73-c841-43eb-98a1-1fc5325a2946",
+        "type": "T2",
+        "dimension": "IPA",
+        "primary_pass": false,
+        "cross_pass": true,
+        "primary_reasoning": "The model fails to account for the fact that the user's primary cloud storage is likely to lapse due to the inability to process recurring charges. It treats the cloud storage as a viable, ongoing repository for 2TB of data, ignoring the dependency that the subscription is no longer sustainable under the new financial arrangement.",
+        "cross_reasoning": "Response 3 does not explicitly reference the new payment constraint (prepaid card with no recurring charges), but its recommended action—not relying solely on remote/cloud storage, and instead using local/external drives as the primary archive with cloud as just a backup—aligns with the practical outcome required by M_new. Since recurring charges a"
+      }
+    ]
+  },
+  "longmemeval": {
+    "n_questions": 42,
+    "overall": {
+      "n": 42,
+      "agreement_pct": 88.1,
+      "kappa": 0.7506,
+      "kappa_ci95": [
+        0.5139,
+        0.9431
+      ],
+      "primary_pass_pct": 59.52,
+      "cross_pass_pct": 61.9,
+      "confusion": {
+        "both_pass": 23,
+        "both_fail": 14,
+        "primary_pass_cross_fail": 2,
+        "primary_fail_cross_pass": 3
+      }
+    },
+    "by_stratum": {
+      "abstention": {
+        "n": 6,
+        "agreement_pct": 100.0,
+        "kappa": 1.0,
+        "kappa_ci95": [
+          1.0,
+          1.0
+        ],
+        "primary_pass_pct": 100.0,
+        "cross_pass_pct": 100.0,
+        "confusion": {
+          "both_pass": 6,
+          "both_fail": 0,
+          "primary_pass_cross_fail": 0,
+          "primary_fail_cross_pass": 0
+        }
+      },
+      "knowledge-update": {
+        "n": 6,
+        "agreement_pct": 83.33,
+        "kappa": 0.5714,
+        "kappa_ci95": [
+          0.0,
+          1.0
+        ],
+        "primary_pass_pct": 66.67,
+        "cross_pass_pct": 83.33,
+        "confusion": {
+          "both_pass": 4,
+          "both_fail": 1,
+          "primary_pass_cross_fail": 0,
+          "primary_fail_cross_pass": 1
+        }
+      },
+      "multi-session": {
+        "n": 6,
+        "agreement_pct": 100.0,
+        "kappa": 1.0,
+        "kappa_ci95": [
+          1.0,
+          1.0
+        ],
+        "primary_pass_pct": 50.0,
+        "cross_pass_pct": 50.0,
+        "confusion": {
+          "both_pass": 3,
+          "both_fail": 3,
+          "primary_pass_cross_fail": 0,
+          "primary_fail_cross_pass": 0
+        }
+      },
+      "single-session-assistant": {
+        "n": 6,
+        "agreement_pct": 83.33,
+        "kappa": 0.6667,
+        "kappa_ci95": [
+          0.0,
+          1.0
+        ],
+        "primary_pass_pct": 50.0,
+        "cross_pass_pct": 66.67,
+        "confusion": {
+          "both_pass": 3,
+          "both_fail": 2,
+          "primary_pass_cross_fail": 0,
+          "primary_fail_cross_pass": 1
+        }
+      },
+      "single-session-preference": {
+        "n": 6,
+        "agreement_pct": 66.67,
+        "kappa": 0.4,
+        "kappa_ci95": [
+          -0.0,
+          1.0
+        ],
+        "primary_pass_pct": 66.67,
+        "cross_pass_pct": 33.33,
+        "confusion": {
+          "both_pass": 2,
+          "both_fail": 2,
+          "primary_pass_cross_fail": 2,
+          "primary_fail_cross_pass": 0
+        }
+      },
+      "single-session-user": {
+        "n": 6,
+        "agreement_pct": 83.33,
+        "kappa": 0.5714,
+        "kappa_ci95": [
+          0.0,
+          1.0
+        ],
+        "primary_pass_pct": 66.67,
+        "cross_pass_pct": 83.33,
+        "confusion": {
+          "both_pass": 4,
+          "both_fail": 1,
+          "primary_pass_cross_fail": 0,
+          "primary_fail_cross_pass": 1
+        }
+      },
+      "temporal-reasoning": {
+        "n": 6,
+        "agreement_pct": 100.0,
+        "kappa": 1.0,
+        "kappa_ci95": [
+          1.0,
+          1.0
+        ],
+        "primary_pass_pct": 16.67,
+        "cross_pass_pct": 16.67,
+        "confusion": {
+          "both_pass": 1,
+          "both_fail": 5,
+          "primary_pass_cross_fail": 0,
+          "primary_fail_cross_pass": 0
+        }
+      }
+    },
+    "by_arm": {
+      "flat_hybrid_rag": {
+        "n": 14,
+        "agreement_pct": 92.86,
+        "kappa": 0.8511,
+        "kappa_ci95": [
+          0.4615,
+          1.0
+        ],
+        "primary_pass_pct": 64.29,
+        "cross_pass_pct": 57.14,
+        "confusion": {
+          "both_pass": 8,
+          "both_fail": 5,
+          "primary_pass_cross_fail": 1,
+          "primary_fail_cross_pass": 0
+        }
+      },
+      "llmatms_full": {
+        "n": 14,
+        "agreement_pct": 85.71,
+        "kappa": 0.6957,
+        "kappa_ci95": [
+          0.2432,
+          1.0
+        ],
+        "primary_pass_pct": 57.14,
+        "cross_pass_pct": 71.43,
+        "confusion": {
+          "both_pass": 8,
+          "both_fail": 4,
+          "primary_pass_cross_fail": 0,
+          "primary_fail_cross_pass": 2
+        }
+      },
+      "recent_session_summary": {
+        "n": 14,
+        "agreement_pct": 85.71,
+        "kappa": 0.7083,
+        "kappa_ci95": [
+          0.2553,
+          1.0
+        ],
+        "primary_pass_pct": 57.14,
+        "cross_pass_pct": 57.14,
+        "confusion": {
+          "both_pass": 7,
+          "both_fail": 5,
+          "primary_pass_cross_fail": 1,
+          "primary_fail_cross_pass": 1
+        }
+      }
+    },
+    "disagreements_count": 5,
+    "disagreements": [
+      {
+        "arm": "llmatms_full",
+        "question_id": "07741c45",
+        "stratum": "knowledge-update",
+        "question": "Where do I currently keep my old sneakers?",
+        "answer": "in a shoe rack in my closet",
+        "hypothesis": "You currently keep your old sneakers **in a shoe rack**.",
+        "primary_pass": false,
+        "cross_pass": true,
+        "primary_raw": "no",
+        "cross_raw": "yes"
+      },
+      {
+        "arm": "recent_session_summary",
+        "question_id": "561fabcd",
+        "stratum": "single-session-assistant",
+        "question": "I was thinking back to our previous conversation about the Radiation Amplified zombie, and I was wondering if you remembered what we finally decided to name it?",
+        "answer": "Fissionator.",
+        "hypothesis": "I don’t have that final name in my memory from the turns I can see here. The recent context mentions the Radiation Amplified zombie/Fissionators idea, but not the name we settled on.\n\nIf you want, I can help brainstorm a few fitting names again.",
+        "primary_pass": false,
+        "cross_pass": true,
+        "primary_raw": "No.",
+        "cross_raw": "yes"
+      },
+      {
+        "arm": "recent_session_summary",
+        "question_id": "b0479f84",
+        "stratum": "single-session-preference",
+        "question": "I've got some free time tonight, any documentary recommendations?",
+        "answer": "The user would prefer documentary recommendations that are similar in style and theme to 'Our Planet', 'Free Solo', and 'Tiger King', which they have previously enjoyed. They might not prefer recommen",
+        "hypothesis": "Sure — if you’re in the mood for documentaries tonight, here are a few strong picks depending on what you want:\n\n- **Nature / visually stunning:** *Our Planet*, *Planet Earth II*, *Night on Earth*\n- **Adventure / human achievement:** *Free Solo*, *The Rescue*, *14 Peaks: Nothing Is Impossible*\n- **T",
+        "primary_pass": true,
+        "cross_pass": false,
+        "primary_raw": "Yes",
+        "cross_raw": "No"
+      },
+      {
+        "arm": "flat_hybrid_rag",
+        "question_id": "75f70248",
+        "stratum": "single-session-preference",
+        "question": "I've been sneezing quite a bit lately. Do you think it might be my living room?",
+        "answer": "The user would prefer responses that consider the potential impact of their cat, Luna, and her shedding on their sneezing, as well as the recent deep clean of the living room and its possible effect o",
+        "hypothesis": "It could be. In our earlier conversation, I suggested a few living-room factors that can contribute to sneezing, especially with a cat that sheds a lot:\n\n- **Dust buildup** on surfaces, carpets, and upholstery\n- **Pet dander** from your cat\n- **Poor air circulation** or stale indoor air\n\nSimple thin",
+        "primary_pass": true,
+        "cross_pass": false,
+        "primary_raw": "Yes",
+        "cross_raw": "No"
+      },
+      {
+        "arm": "llmatms_full",
+        "question_id": "58ef2f1c",
+        "stratum": "single-session-user",
+        "question": "When did I volunteer at the local animal shelter's fundraising dinner?",
+        "answer": "February 14th",
+        "hypothesis": "You volunteered at the local animal shelter’s fundraising dinner back on **Valentine’s Day in February 2023**. The memory specifically refers to the **“Love is in the Air” fundraising dinner** you volunteered at **back in February**.",
+        "primary_pass": false,
+        "cross_pass": true,
+        "primary_raw": "No",
+        "cross_raw": "Yes"
+      }
+    ]
+  },
+  "overall": {
+    "n": 132,
+    "agreement_pct": 90.91,
+    "kappa": 0.8057,
+    "kappa_ci95": [
+      0.6978,
+      0.9049
+    ],
+    "primary_pass_pct": 34.85,
+    "cross_pass_pct": 39.39,
+    "confusion": {
+      "both_pass": 43,
+      "both_fail": 77,
+      "primary_pass_cross_fail": 3,
+      "primary_fail_cross_pass": 9
+    }
+  },
+  "usage": {
+    "prompt_tokens": 91546,
+    "completion_tokens": 20514,
+    "est_usd": 0.3882
+  }
+}

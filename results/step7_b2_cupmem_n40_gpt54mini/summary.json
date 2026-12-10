@@ -1,0 +1,52 @@
+{
+  "meta": {
+    "task": "Step7_B2a_CUPMem_N20_to_N40",
+    "base_model": "gpt-5.4-mini",
+    "base_url": "https://api.openai.com/v1",
+    "judge_model": "google/gemini-3.1-flash-lite",
+    "updated_utc": "2026-12-09T11:54:58.607454+00:00"
+  },
+  "status": "COMPLETE",
+  "next20": {
+    "n_total": 20,
+    "n_t1": 10,
+    "n_t2": 10,
+    "T1_SR": 50.0,
+    "T1_PR": 50.0,
+    "T1_IPA": 60.0,
+    "T2_SR": 80.0,
+    "T2_PR": 90.0,
+    "T2_IPA": 70.0,
+    "All_SR": 65.0,
+    "All_PR": 70.0,
+    "All_IPA": 65.0,
+    "Overall": 66.7,
+    "total_calls": 17806,
+    "prompt_tokens": 57714147,
+    "completion_tokens": 2576730,
+    "n_target": 20,
+    "complete": true,
+    "est_base_usd": 54.8809
+  },
+  "merged_n40": {
+    "n_total": 40,
+    "n_t1": 20,
+    "n_t2": 20,
+    "T1_SR": 70.0,
+    "T1_PR": 60.0,
+    "T1_IPA": 60.0,
+    "T2_SR": 55.0,
+    "T2_PR": 70.0,
+    "T2_IPA": 60.0,
+    "All_SR": 62.5,
+    "All_PR": 65.0,
+    "All_IPA": 60.0,
+    "Overall": 62.5,
+    "total_calls": 35543,
+    "prompt_tokens": 115237522,
+    "completion_tokens": 5181740,
+    "n_target": 40,
+    "complete": true,
+    "est_base_usd": 109.746
+  }
+}

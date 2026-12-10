@@ -1,0 +1,196 @@
+{
+  "meta": {
+    "base_model": "openai/gpt-5.4-mini",
+    "judge_model": "google/gemini-3.1-flash-lite",
+    "n_questions": 21,
+    "subset_manifest": "data/LongMemEval/dev_21_ids.json",
+    "arms": [
+      "flat_hybrid_rag",
+      "recent_session_summary",
+      "llmatms_full",
+      "llmatms_no_ledger"
+    ]
+  },
+  "arms": {
+    "flat_hybrid_rag": {
+      "n_total": 21,
+      "correct_total": 15,
+      "Overall": 71.4,
+      "by_stratum": {
+        "abstention": {
+          "correct": 3,
+          "total": 3,
+          "acc": 100.0
+        },
+        "knowledge-update": {
+          "correct": 3,
+          "total": 3,
+          "acc": 100.0
+        },
+        "multi-session": {
+          "correct": 2,
+          "total": 3,
+          "acc": 66.7
+        },
+        "single-session-assistant": {
+          "correct": 1,
+          "total": 3,
+          "acc": 33.3
+        },
+        "single-session-preference": {
+          "correct": 2,
+          "total": 3,
+          "acc": 66.7
+        },
+        "single-session-user": {
+          "correct": 3,
+          "total": 3,
+          "acc": 100.0
+        },
+        "temporal-reasoning": {
+          "correct": 1,
+          "total": 3,
+          "acc": 33.3
+        }
+      },
+      "total_calls": 21,
+      "prompt_tokens": 28656,
+      "completion_tokens": 1468
+    },
+    "recent_session_summary": {
+      "n_total": 21,
+      "correct_total": 9,
+      "Overall": 42.9,
+      "by_stratum": {
+        "abstention": {
+          "correct": 2,
+          "total": 3,
+          "acc": 66.7
+        },
+        "knowledge-update": {
+          "correct": 2,
+          "total": 3,
+          "acc": 66.7
+        },
+        "multi-session": {
+          "correct": 2,
+          "total": 3,
+          "acc": 66.7
+        },
+        "single-session-assistant": {
+          "correct": 0,
+          "total": 3,
+          "acc": 0.0
+        },
+        "single-session-preference": {
+          "correct": 0,
+          "total": 3,
+          "acc": 0.0
+        },
+        "single-session-user": {
+          "correct": 3,
+          "total": 3,
+          "acc": 100.0
+        },
+        "temporal-reasoning": {
+          "correct": 0,
+          "total": 3,
+          "acc": 0.0
+        }
+      },
+      "total_calls": 21,
+      "prompt_tokens": 21272,
+      "completion_tokens": 1433
+    },
+    "llmatms_full": {
+      "n_total": 21,
+      "correct_total": 14,
+      "Overall": 66.7,
+      "by_stratum": {
+        "abstention": {
+          "correct": 3,
+          "total": 3,
+          "acc": 100.0
+        },
+        "knowledge-update": {
+          "correct": 3,
+          "total": 3,
+          "acc": 100.0
+        },
+        "multi-session": {
+          "correct": 2,
+          "total": 3,
+          "acc": 66.7
+        },
+        "single-session-assistant": {
+          "correct": 1,
+          "total": 3,
+          "acc": 33.3
+        },
+        "single-session-preference": {
+          "correct": 1,
+          "total": 3,
+          "acc": 33.3
+        },
+        "single-session-user": {
+          "correct": 3,
+          "total": 3,
+          "acc": 100.0
+        },
+        "temporal-reasoning": {
+          "correct": 1,
+          "total": 3,
+          "acc": 33.3
+        }
+      },
+      "total_calls": 2285,
+      "prompt_tokens": 5877482,
+      "completion_tokens": 283673
+    },
+    "llmatms_no_ledger": {
+      "n_total": 21,
+      "correct_total": 14,
+      "Overall": 66.7,
+      "by_stratum": {
+        "abstention": {
+          "correct": 3,
+          "total": 3,
+          "acc": 100.0
+        },
+        "knowledge-update": {
+          "correct": 3,
+          "total": 3,
+          "acc": 100.0
+        },
+        "multi-session": {
+          "correct": 2,
+          "total": 3,
+          "acc": 66.7
+        },
+        "single-session-assistant": {
+          "correct": 1,
+          "total": 3,
+          "acc": 33.3
+        },
+        "single-session-preference": {
+          "correct": 1,
+          "total": 3,
+          "acc": 33.3
+        },
+        "single-session-user": {
+          "correct": 3,
+          "total": 3,
+          "acc": 100.0
+        },
+        "temporal-reasoning": {
+          "correct": 1,
+          "total": 3,
+          "acc": 33.3
+        }
+      },
+      "total_calls": 21,
+      "prompt_tokens": 32130,
+      "completion_tokens": 1835
+    }
+  }
+}

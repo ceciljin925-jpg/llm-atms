@@ -1,0 +1,86 @@
+{
+  "meta": {
+    "task": "Step7_B1_Dev_STALE_DevVal10",
+    "base_model": "gpt-5.4-mini",
+    "base_url": "https://api.openai.com/v1",
+    "judge_model": "google/gemini-3.1-flash-lite",
+    "embedding_model": "sentence-transformers/all-minilm-l6-v2",
+    "n_scenarios": 10,
+    "arms": [
+      "v51_router_only",
+      "v51_full"
+    ],
+    "updated_utc": "2026-12-09T06:49:30.576091+00:00"
+  },
+  "status": "COMPLETE",
+  "arms": {
+    "v51_router_only": {
+      "n_total": 10,
+      "n_t1": 5,
+      "n_t2": 5,
+      "T1_SR": 60.0,
+      "T1_PR": 40.0,
+      "T1_IPA": 80.0,
+      "T2_SR": 40.0,
+      "T2_PR": 80.0,
+      "T2_IPA": 60.0,
+      "All_SR": 50.0,
+      "All_PR": 60.0,
+      "All_IPA": 70.0,
+      "Overall": 60.0,
+      "total_calls": 60,
+      "prompt_tokens": 189710,
+      "completion_tokens": 9186,
+      "n_target": 10,
+      "complete": true,
+      "est_base_usd": 0.1836,
+      "v5_telemetry": {
+        "mean_suspension_rate_pct": 14.95,
+        "mean_potential_conflict_edges": 0.0,
+        "queries_total": 30,
+        "verifier_triggered_queries": 0,
+        "verifier_trigger_rate_pct": 0.0,
+        "verified_superseded_pairs": 0,
+        "kept_potential_pairs": 0,
+        "dismissed_active_pairs": 0
+      }
+    },
+    "v51_full": {
+      "n_total": 10,
+      "n_t1": 5,
+      "n_t2": 5,
+      "T1_SR": 80.0,
+      "T1_PR": 60.0,
+      "T1_IPA": 80.0,
+      "T2_SR": 40.0,
+      "T2_PR": 80.0,
+      "T2_IPA": 80.0,
+      "All_SR": 60.0,
+      "All_PR": 70.0,
+      "All_IPA": 80.0,
+      "Overall": 70.0,
+      "total_calls": 90,
+      "prompt_tokens": 244665,
+      "completion_tokens": 13108,
+      "n_target": 10,
+      "complete": true,
+      "est_base_usd": 0.2425,
+      "v5_telemetry": {
+        "mean_suspension_rate_pct": 14.95,
+        "mean_potential_conflict_edges": 0.0,
+        "queries_total": 30,
+        "verifier_triggered_queries": 30,
+        "verifier_trigger_rate_pct": 100.0,
+        "verified_superseded_pairs": 10,
+        "kept_potential_pairs": 2,
+        "dismissed_active_pairs": 13
+      }
+    }
+  },
+  "budget_snapshot": {
+    "spent_usd": 0.4261,
+    "max_usd": null,
+    "total_prompt_tokens": 434375,
+    "total_completion_tokens": 22294
+  }
+}
